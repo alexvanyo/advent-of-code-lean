@@ -1,0 +1,15 @@
+import AdventOfCode2026.Day
+import AdventOfCode2026.Example.Solution
+
+namespace AdventOfCode2026
+
+/-- All registered days, in order. Keep this importing only `Solution` modules so `aoc` and `verify` link fast. -/
+def allDays : List DayEntry := [
+  Example.dayEntry
+]
+
+/-- Look up a registered day by number. -/
+def findDay? (n : Nat) : Option DayEntry :=
+  allDays.find? (·.day == n)
+
+end AdventOfCode2026

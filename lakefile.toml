@@ -1,0 +1,24 @@
+name = "AdventOfCode2026"
+version = "0.1.0"
+keywords = ["advent-of-code", "lean4", "mathlib", "formal-verification"]
+defaultTargets = ["AdventOfCode2026", "aoc", "verify"]
+
+[leanOptions]
+pp.unicode.fun = true # pretty-prints `fun a ↦ b`
+autoImplicit = false
+
+[[require]]
+name = "mathlib"
+scope = "leanprover-community"
+rev = "v4.34.0"
+
+[[lean_lib]]
+name = "AdventOfCode2026"
+
+[[lean_exe]]
+name = "aoc"
+root = "Main"
+
+[[lean_exe]]
+name = "verify"
+root = "Verify"
