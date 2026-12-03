@@ -1,11 +1,13 @@
 import AdventOfCode2026.Day
 import AdventOfCode2026.Example.Solution
+import AdventOfCode2026.Day01.Solution
 
 namespace AdventOfCode2026
 
 /-- All registered days, in order. Keep this importing only `Solution` modules so `aoc` and `verify` link fast. -/
 def allDays : List DayEntry := [
-  Example.dayEntry
+  Example.dayEntry,
+  Day01.dayEntry
 ]
 
 /-- Look up a registered day by number. -/
