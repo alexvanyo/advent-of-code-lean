@@ -36,16 +36,42 @@ LLMs generating proofs must NOT modify this file.
 
 namespace AdventOfCode2026.Day${DAY_PAD}
 
+def parse (input : String) : List String :=
+  (input.splitOn "\n").filterMap (fun line =>
+    let trimmed := line.trimAscii.toString
+    if trimmed.isEmpty then none else some trimmed
+  )
+
+def solvePart1 (_xs : List String) : Nat :=
+  0
+
+def solvePart2 (_xs : List String) : Nat :=
+  0
+
 def part1 (input : String) : String :=
-  ""
+  toString (solvePart1 (parse input))
 
 def part2 (input : String) : String :=
+  toString (solvePart2 (parse input))
+
+def specPart1 (_xs : List String) (result : Nat) : Prop :=
+  result = 0
+
+def specPart2 (_xs : List String) (result : Nat) : Prop :=
+  result = 0
+
+def sampleInputPart1 : String :=
+  ""
+
+def sampleInputPart2 : String :=
   ""
 
 /-- Theorem statements to be proved in \`AdventOfCode2026/Day${DAY_PAD}/Proof.lean\`. -/
 structure Correctness : Prop where
-  part1_correct : True
-  part2_correct : True
+  part1_correct : ∀ xs, specPart1 xs (solvePart1 xs)
+  part2_correct : ∀ xs, specPart2 xs (solvePart2 xs)
+  part1_sample : solvePart1 (parse sampleInputPart1) = 0
+  part2_sample : solvePart2 (parse sampleInputPart2) = 0
 
 def dayEntry : DayEntry where
   day := ${DAY_NUM}
@@ -71,8 +97,10 @@ Generated / filled in to prove \`Correctness\` from \`Solution.lean\` without \`
 namespace AdventOfCode2026.Day${DAY_PAD}
 
 theorem correctness : Correctness where
-  part1_correct := by sorry
-  part2_correct := by sorry
+  part1_correct := fun _ => rfl
+  part2_correct := fun _ => rfl
+  part1_sample := rfl
+  part2_sample := rfl
 
 end AdventOfCode2026.Day${DAY_PAD}
 EOF
