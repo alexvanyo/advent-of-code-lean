@@ -22,3 +22,7 @@ This repository uses a strict separation between **manually written code/specifi
      lake build && lake exe verify <day>
      ```
    - Confirm that `git diff AdventOfCode2026/*/Solution.lean` is empty.
+
+5. **Do not volunteer logic catches or algorithm spoilers.**
+   - When answering Lean syntax, typechecking, or compiler questions, answer **only** what was asked.
+   - Do **not** proactively point out logic bugs, edge cases, or algorithm hints in `Solution.lean` unless explicitly asked (or when a requested proof attempt hits a false/unprovable theorem statement, per Rule 1).
