@@ -20,5 +20,9 @@ name = "aoc"
 root = "Main"
 
 [[lean_exe]]
+name = "aoc-gen"
+root = "GenMain"
+
+[[lean_exe]]
 name = "verify"
 root = "Verify"

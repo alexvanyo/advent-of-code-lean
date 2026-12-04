@@ -1,0 +1,25 @@
+import AdventOfCode2026.Day
+import AdventOfCode2026.Day03.GenSolution
+import AdventOfCode2026.Day04.GenSolution
+
+namespace AdventOfCode2026
+
+/-- All registered runtime-optimal (`GenSolution`) days, in order. -/
+def allGenDays : List DayEntry := [
+  { day := 3
+    title := "Day 03 (Gen)"
+    modulePrefix := "AdventOfCode2026.Day03.Gen"
+    part1 := Day03.Gen.part1
+    part2 := Day03.Gen.part2 },
+  { day := 4
+    title := "Day 04 (Gen)"
+    modulePrefix := "AdventOfCode2026.Day04.Gen"
+    part1 := Day04.Gen.part1
+    part2 := Day04.Gen.part2 }
+]
+
+/-- Look up a registered `GenSolution` day by number. -/
+def findGenDay? (n : Nat) : Option DayEntry :=
+  allGenDays.find? (·.day == n)
+
+end AdventOfCode2026
