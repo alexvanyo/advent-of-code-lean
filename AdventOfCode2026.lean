@@ -6,3 +6,4 @@ import AdventOfCode2026.Day02.Proof
 import AdventOfCode2026.Day03.Proof
 import AdventOfCode2026.Day04.Proof
 import AdventOfCode2026.Day05.Proof
+import AdventOfCode2026.Day06.Proof

@@ -5,6 +5,7 @@ import AdventOfCode2026.Day02.Solution
 import AdventOfCode2026.Day03.Solution
 import AdventOfCode2026.Day04.Solution
 import AdventOfCode2026.Day05.Solution
+import AdventOfCode2026.Day06.Solution
 
 namespace AdventOfCode2026
 
@@ -15,7 +16,8 @@ def allDays : List DayEntry := [
   Day02.dayEntry,
   Day03.dayEntry,
   Day04.dayEntry,
-  Day05.dayEntry
+  Day05.dayEntry,
+  Day06.dayEntry
 ]
 
 /-- Look up a registered day by number. -/
