@@ -2,6 +2,7 @@ import AdventOfCode2026.Day
 import AdventOfCode2026.Day03.GenSolution
 import AdventOfCode2026.Day04.GenSolution
 import AdventOfCode2026.Day07.GenSolution
+import AdventOfCode2026.Day08.GenSolution
 
 namespace AdventOfCode2026
 
@@ -21,7 +22,12 @@ def allGenDays : List DayEntry := [
     title := "Day 07 (Gen)"
     modulePrefix := "AdventOfCode2026.Day07.Gen"
     part1 := Day07.Gen.part1
-    part2 := Day07.Gen.part2 }
+    part2 := Day07.Gen.part2 },
+  { day := 8
+    title := "Day 08 (Gen)"
+    modulePrefix := "AdventOfCode2026.Day08.Gen"
+    part1 := Day08.Gen.part1
+    part2 := Day08.Gen.part2 }
 ]
 
 /-- Look up a registered `GenSolution` day by number. -/
