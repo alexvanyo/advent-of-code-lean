@@ -9,3 +9,4 @@ import AdventOfCode2026.Day05.Proof
 import AdventOfCode2026.Day06.Proof
 import AdventOfCode2026.Day07.Proof
 import AdventOfCode2026.Day08.Proof
+import AdventOfCode2026.Day09.Proof
